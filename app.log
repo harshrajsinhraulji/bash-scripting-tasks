@@ -1,0 +1,4 @@
+[2026-11-27 10:00:01] INFO Service started
+[2026-11-27 10:02:14] ERROR Database connection failed
+[2026-11-27 10:05:40] WARN High memory usage
+[2026-11-27 10:08:11] ERROR Timeout ERROR retrying request
